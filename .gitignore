@@ -1,0 +1,4 @@
+# Dependencies and generated preview images
+**/node_modules/
+presentation/preview/
+*.log
