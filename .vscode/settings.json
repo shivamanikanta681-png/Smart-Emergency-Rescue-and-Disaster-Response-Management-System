@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "*.cpp": "cpp"
+    },
+    "C_Cpp.default.compilerPath": "C:\\mingw64\\bin\\g++.exe",
+    "C_Cpp.default.cppStandard": "c++17",
+    "code-runner.executorMap": {
+        "cpp": "cd /d \"$dir\" && C:\\mingw64\\bin\\g++.exe -std=c++17 -O2 \"$fileName\" -o \"$fileNameWithoutExt.exe\" && \".\\$fileNameWithoutExt.exe\""
+    }
+}
